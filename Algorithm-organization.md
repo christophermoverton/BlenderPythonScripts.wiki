@@ -12,8 +12,10 @@ Next I set up the process of creating 2x2 areas of a given starting polygon foll
 This finishes a 2x2 selections list.  
 
 Here is an occupancy diagram that shows the construction of a 2x2 selection area:
-![](https://drive.google.com/file/d/0B2Wx_gGmbQWrZW95YkFKaDlfcnM/view?usp=sharing)
+[](Untitled drawing.jpg)
+![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/Untitled drawing.jpg)
 
+There are cases when the rules for direction yield a false positive, that is, where the direction is changed relative to the general orientation of the column by column 2x2 list population.  Mostly this occurs either leading to an ambiguous condition at the outset of a given new row, where either neighbor may have the same degrees of freedom, or at the row space boundary conditions leads to the same ambiguity.  In this case where the row space boundary has been encountered, I simply tossed out the zero degrees of freedom in determining direction.  Elsewhere this condition is left open.        
 
 Now in working with the arbitrary M x N selections list case, I make use of the 2x2 selections lists.  One would note that any odd number is merely an even number +/- 1 .  Thus any user selection area defined  as greater than 2 can be defined by some multiple of a 2x2 selection area followed by an odd or halving of a 2x2 selection area if the user defined mxn selection has an odd component.  The trickier parts in the odd cases are in ensuring that halving assignments of a given 2x2 selection area from one MxN selection area to the next are properly shared.  And then next, noting that in more generalized circumstances, an odd MxN selection may not evenly divide (remainder zero) a given total section area.  In this case, one employs a remainder method for filling in a best fit K x L selection area (where K, L < = M,N).  I usually created continues on the iterator, thus when attempting to access, for instance, coordinates outside of the total section area (or a coordinate value namely outside of the column space) in solving this problem, and row space likewise.
 
