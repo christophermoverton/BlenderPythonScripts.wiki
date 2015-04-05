@@ -9,4 +9,4 @@ Third to check on the subdivision grid all other intersection points (outside of
 Here are models depicting crossings checks:
 ![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/Mon1.jpg)
 ![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/Mon2.jpg)
-![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/Mon3.jpg)
+![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/Mond3.jpg)
