@@ -6,6 +6,7 @@ First to assign to nodes by position.
 Second rank ordering nodes by x and y axis respectively.
 Third to check on the subdivision grid all other intersection points (outside of the grid boundaries) for crossings. 
 
-Here is a couple of models depicting a crossings check:
+Here are models depicting crossings checks:
 ![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/Mon1.jpg)
 ![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/Mon2.jpg)
+![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/Mon3.jpg)
