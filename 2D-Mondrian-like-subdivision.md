@@ -19,4 +19,4 @@ Here are models depicting crossings checks:
 
 For the example above, for instance, an edge drawn from 3 in the 'down' direction terminates at the nearest crossing node.  To resume drawing from the crossing node means according to rules drawing the edge to the 'right' since the crossing node to the 'left' is negative for crossing.
 
-While at node 2 we draw 'top' 2 crossing node positions up, and terminate the edge.  A new edge formed at this terminus would form to the right terminating at node 3.  
+While at node 2 we draw 'top' 2 crossing node positions up, and terminate the edge.  A new edge formed at this terminus would form to the right terminating at node 3. An edge drawn to the right from node 1 terminates at the crossing node 1 unit above node 2.  This in turn leads to a node that can be drawn 1 unit down to node 2 and 1 unit up to the crossing node 3+ terminus. 
