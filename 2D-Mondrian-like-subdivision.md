@@ -24,10 +24,10 @@ While at node 2 we draw 'top' 2 crossing node positions up, and terminate the ed
 
 **Rules for drawing faces**
 
-*Nodes are prioritized for the construction of faces.  All faces are constructed from nodes first, and
+* Nodes are prioritized for the construction of faces.  All faces are constructed from nodes first, and
 then remainder faces are determined from incompleteness.
-*Faces are drawn from nodes where starting in one of 4 directions and drawing in a counterclockwise manner.  Face's are determined by two edges, one starting in the given starting direction away from such node, and secondly according to the counterclockwise direction chosen on the second vertex.  The remaining vertex is determined using the projected axis length of the second vertex alongside the projected axis length from node vertex to the first edge length's endpoint vertex.
-*A construction sweep is prioritized from left to right (x axis ordering) on nodes.  
-*Face overlap constructions are avoided, that is adding into the same area, or adding a face which overlaps into such area.
+* Faces are drawn from nodes where starting in one of 4 directions and drawing in a counterclockwise manner.  Face's are determined by two edges, one starting in the given starting direction away from such node, and secondly according to the counterclockwise direction chosen on the second vertex.  The remaining vertex is determined using the projected axis length of the second vertex alongside the projected axis length from node vertex to the first edge length's endpoint vertex.
+* A construction sweep is prioritized from left to right (x axis ordering) on nodes.  
+* Face overlap constructions are avoided, that is adding into the same area, or adding a face which overlaps into such area.
  
   
