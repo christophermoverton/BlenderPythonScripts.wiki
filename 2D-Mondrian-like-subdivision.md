@@ -21,3 +21,13 @@ Here are models depicting crossings checks:
 For the example above, for instance, an edge drawn from 3 in the 'down' direction terminates at the nearest crossing node.  To resume drawing from the crossing node means according to rules drawing the edge to the 'right' since the crossing node to the 'left' is negative for crossing.
 
 While at node 2 we draw 'top' 2 crossing node positions up, and terminate the edge.  A new edge formed at this terminus would form to the right terminating at node 3. An edge drawn to the right from node 1 terminates at the crossing node 1 unit above node 2.  This in turn leads to a node that can be drawn 1 unit down to node 2 and 1 unit up to the crossing node 3+ terminus. 
+
+**Rules for drawing faces
+
+*Nodes are prioritized for the construction of faces.  All faces are constructed from nodes first, and
+then remainder faces are determined from incompleteness.
+*Faces are drawn from nodes where starting in one of 4 directions and drawing in a counterclockwise manner.  Face's are determined by two edges, one starting in the given starting direction away from such node, and secondly according to the counterclockwise direction chosen on the second vertex.  The remaining vertex is determined using the projected axis length of the second vertex alongside the projected axis length from node vertex to the first edge length's endpoint vertex.
+*A construction sweep is prioritized from left to right (x axis ordering) on nodes.  
+*Face overlap constructions are avoided, that is adding into the same area, or adding a face which overlaps into such area.
+ 
+  
