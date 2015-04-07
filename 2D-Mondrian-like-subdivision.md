@@ -33,4 +33,4 @@ then remainder faces are determined from incompleteness.
 * Faces are tracked by vertices in a list, and also keyed by vertices into a corresponding face bucket.
 * Any candidate face is checked for overlap by measuring node overlaps given any already keyed face with nodes that intersect (will provide a sketching of this)
  
-  
+![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/Mond4.jpg)  
