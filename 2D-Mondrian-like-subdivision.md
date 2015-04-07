@@ -14,6 +14,7 @@ Here are models depicting crossings checks:
 **Rules for crossing**
 * Node have crossing precedent.
 * An edge starting from a crossing node, does not have an edge terminating on a non passing neighbor crossing node, but may pass into a crossing node if positive for crossing or if a neighboring node is non crossing or a regular node, or in other words, all edges starting from a crossing node may not have a 4 direction radial pattern but instead contingent on the neighboring crossing positives assigned.
+The no terminating on a non crossing node rule, is excepted in the case of a non crossing nodes not already having been drawn by an edge.
 * Crossing nodes and nodes alike have boundary clearance direction leeway.  Meaning we can draw a subdivision edge in the direction of the nearest boundary, as long as such boundary is on a neighboring position/point.
 * All edges starting from a node have 4 directions, and terminate on crossing nodes whether positive or negative for crossing.
 * All edges must start and end when passing into a node, but may cross (pass through) a crossing node.
@@ -29,5 +30,7 @@ then remainder faces are determined from incompleteness.
 * Faces are drawn from nodes where starting in one of 4 directions and drawing in a counterclockwise manner.  Face's are determined by two edges, one starting in the given starting direction away from such node, and secondly according to the counterclockwise direction chosen on the second vertex.  The remaining vertex is determined using the projected axis length of the second vertex alongside the projected axis length from node vertex to the first edge length's endpoint vertex.
 * A construction sweep is prioritized from left to right (x axis ordering) on nodes.  
 * Face overlap constructions are avoided, that is adding into the same area, or adding a face which overlaps into such area.
+* Faces are tracked by vertices in a list, and also keyed by vertices into a corresponding face bucket.
+* Any candidate face is checked for overlap by measuring node overlaps given any already keyed face with nodes that intersect (will provide a sketching of this)
  
   
