@@ -34,3 +34,10 @@ then remainder faces are determined from incompleteness.
 * Any candidate face is checked for overlap by measuring node overlaps given any already keyed face with nodes that intersect (will provide a sketching of this)
  
 ![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/Mond4.jpg)  
+
+Intersection testing starts by considering any face as a composition of the simplest irreducible face element (e.g., consider that the starting node for such face should have an adjacent neighbor crossing node in orthogonal direction alongside one node compliment that is a neighbor of both such neighbors that is likewise at a basis inside such face), then we can describe any face as a aggregate composition of nuclear face elements (i.e., the smallest irreducible face) that occupies such face.  Then one can describe an intersection test as follows (I'll call such irreducible face a 'simple' face):
+
+*  Any face is given by the union of all simple faces as a subset.
+*  Any simple face that belongs to the union of another subset 'face', fails the intersection test.
+
+Here then has a relatively simple feature of defining such simple faces subset for any defined face, and from this examining this union for intersection failures.  In this case, I hadn't wanted to flunk any face (by way of simple face unions), however, with intersection failure, but instead the algorithm works to only complete flunk such face construction if the root node simple face (only 1 such root node simple face exists such to contain our node point which is represents a corner in such union) has already been given in another face by simple union faces subset.  Instead if the root node simple face passes, then we pass all passing faces to another algorithm.  Which re defines a passing intersection test, by starting from the root node and redrawing simple faces in either orthogonal neighboring directions.  Until reaching a 'no pass' limit.  This also ensures neither passing (by way of ordering) non contiguous nodes, as in the case of an intersection which span overlaps 1 intersecting regions but has 2 non contiguous passing regions.  
