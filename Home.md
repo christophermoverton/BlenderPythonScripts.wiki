@@ -23,10 +23,10 @@ A current project that I presently completing work on is a Gabriel Graph generat
 
 If you are interested in, for instance a Circle packing method here is a rough outline:
 
- First pick a vertex representing a circumcircle center (1rst circumcircle).  
+ First pick a vertex representing a tangent circle center (1rst circumcircle).  
 Randomly pick a circle size/radii  (reasonable constraints for the desired graph) for this circle.
-Using polar coordinates randomly assing the direction relating between the first circle and a second circle. 
-Randomly assign a size (using same random assingment constraints found in step 2 for circle 1). 
-Now we can pack circles where randomly picking a polar angle (excluding that in step 3). For the next tangent circumcircle again projecting from circle one. .   As cited from a volume in the Journal of Computational Geometry (JoCG 6(1), 1-20 2015),  Where tangent circles C, C1, and C2 are exterior relative to one another and C having origin O((r1+r) cos phi , (r1+r) sin phi), C1 origin (0,0) and C2 origin (r1+r2,0) and phi is the angle subtended from C1C2 to C1C then r = 2r1r2/(r2-r1(r2+r1)cos phi)-r1 .  
-We procedurally repeat the procedure of packing circles around the circle generated in step 1, until given to a desired number of edges.
-Then we repeat the steps of packing procedurally circles around remaining circles, repeating all of this until a desired graph area has been filled.  
+Using polar coordinates randomly assigning the direction relating between the first circle and a second circle. 
+Randomly assign a size (using same random assignment constraints found in step 2 for circle 1). 
+Now we can pack circles where randomly picking a polar angle (excluding that in step 3). For the next tangent circle again projecting from circle one. .   As cited from a volume in the Journal of Computational Geometry (JoCG 6(1), 1-20 2015),  Where tangent circles C, C1, and C2 are exterior relative to one another and C having origin O((r1+r) cos phi , (r1+r) sin phi), C1 origin (0,0) and C2 origin (r1+r2,0) and phi is the angle subtended from C1C2 to C1C then r = 2r1r2/(r2-r1(r2+r1)cos phi)-r1 .  
+We repeat the procedure of packing circles around the circle generated in step 1, until given to a desired number of edges.
+Then we repeat the steps of packing circles around remaining circles, all of this until a desired graph area has been filled.  
