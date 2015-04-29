@@ -1,0 +1,5 @@
+Work in progress at the moment.  
+
+So far am assembling some potential useful tools that I think can be helpful for graph generation here.  Namely, one solving for a tangent circle given two existing circles (already tangent in this case to one another), and the other problem solve for the a fourth tangent circle given three circles (already tangent in relation to one another).  This later problem is referred to as the Problem of Apollonius, and a solution were provisioned in 1996 (believe it or not) involving the solving of simultaneously three quadratic equations leading to a linear equations simplification.  This in turn plugged back into one of the original quadratics, and solved for r and such r value leading to a determination of the circles x, and y center coordinates.  [Problem of Apollonius code solutions](http://rosettacode.org/wiki/Problem_of_Apollonius)
+
+You can find further referring information here [Further Problem of Apollonius information](http://mathworld.wolfram.com/ApolloniusProblem.html)
