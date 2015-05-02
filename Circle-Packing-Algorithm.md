@@ -34,3 +34,11 @@ A closed sub arc can actually consists of one or more tangent circles that invar
 A 1 tangent problem leads to the creation of a new tangent circle with a distinct closure set and is never considered a subset to any existing sub arc closure set.
 
 As in the previous algorithm that I worked on, namely the Gabriel Graph generator, neither having tangent triads obviously leave less conspicuous the generation of polygons.  In this case, I may utilize the modified Dijkstra algorithm for path tracing here, for instance. 
+
+Update 5/1/15:  
+
+So the problem that I have visualized thus far in the algorithm occurs when paths from sub arcs eventually leave the construction of a tangent circle overlapping an existing set.  It seems this problem would require some testing algorithm to ensure that vicinity circle neighbors are included in so far as tangent circle construction (where such neighbors weren't readily tangent to our primary Queued tangent circle).   Another solution that I have conceived, or likely I imagine someone else has already conceived of this and I have merely re stumbled upon this is an algorithm that goes as follows:
+
+![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/CirclePacking.png)
+
+There are several aspects to this construction that change the nature of the circle packing problem here.
