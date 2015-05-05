@@ -42,3 +42,5 @@ So the problem that I have visualized thus far in the algorithm occurs when path
 ![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/CirclePacking.png)
 
 There are several aspects to this construction that change the nature of the circle packing problem here.
+
+Update 5/4/15:  Restrictions on Apollonius solution are such that they are no solutions in the nesting circles case for the subdivision type mention in the previous update.  So I am researching at the moment other methods here, namely with publicly provided code, for instance, furnished by Charles R Collins and Kenneth Stephenson.  This method actually employs generating a packing from a triangulated Complex K a circle packing instance.  It would appear based upon my rough understanding of this, that this involves approximating from the complex K a best fit, and is an approximating iterated procedure, where best fit is specified by an error amount and a 'target' fit.  At the moment I am working on creating something of a random monotone polygon generator, and then potentially from this creating something of a triangulated polygon covering for this. 
