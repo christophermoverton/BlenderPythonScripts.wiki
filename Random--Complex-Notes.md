@@ -40,3 +40,9 @@ So, I've also completed a given addition to RandomComplex3.py which includes cub
 5/12/15 
 
 So after any number of trials with algorithm fixing cubic spline interpolation for a given edge segment, it appears curve stability of iterated n gon subdivisions of higher degree becomes problematic, that is, where the curve oscillations lead to vertices further away, not closer to the original subdividing edge.  I suspect this is likely owing to maintaining continuity between first derivatives on either edge endpoint coupled with fixed boundary conditions, and where the differential between first derivatives are greater on either end point lead to rising of such conditions.  A little bit of on line research yielded a corner cutting method called Chaikin's method, or alternately I've implemented a randomized method, which were inversely additive in the subdivision process, as opposed to being additive and destructive.  As given in the original algorithm version of this type, I take a randomized proportion of the original edge length and this forms a normal translation from the original subdividing vertex midpoint. 
+
+Not to get myself too sidetracked here, but this has rekindled some interest in topographical contouring which brings up an interesting side note, since I were thinking about the random topographical map generation from the standpoint of circle packing routines, and then adding to this with described 
+circumcircles (for such packing method), one defining potentially closed contour paths.  Here I've also 
+considered randomized gradient fields, to be used in determining scalars in side the closed contour
+region in so defining the shape of the original polygon, that presumably, prior may have been smoothed mathematical by any given iteration.  This still leads to the contours connectivity problem in 3d modeling especially where normals between edges are significantly varied.
+
