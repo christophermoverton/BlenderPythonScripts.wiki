@@ -1,3 +1,4 @@
+
 5/5/15  At the moment working on a random monotone polygon generator, although there additional work needed in this problem.  
 
 The algorithms general working goes as follows:
@@ -46,3 +47,6 @@ circumcircles (for such packing method), one defining potentially closed contour
 considered randomized gradient fields, to be used in determining scalars in side the closed contour
 region in so defining the shape of the original polygon, that presumably, prior may have been smoothed mathematical by any given iteration.  This still leads to the contours connectivity problem in 3d modeling especially where normals between edges are significantly varied.
 
+Here is an example polygon generated with inset subdivision, and then given to random height mapping along the defined contour face loops
+
+![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/mountain2.png)
