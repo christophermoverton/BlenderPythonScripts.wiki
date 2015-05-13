@@ -5,3 +5,35 @@
 While 2 solutions are yielded in such case, we choose the minimum distance given from either solution.
 
 The geometric diagram actually is illustrated for the purpose of another problem here which is given a secant of three intersecting secants forming a triangle also yielding a Circumcircle find the nearest distance for a given point P on the secant to Circle.  
+
+The procedural method in pseudo code goes as follows:
+
+1.  Translate all points (relevant) of the circle to the circle's center C.  That is, using translation = circle center x and circle center y.
+xtranslate = x - Cx
+ytranslate = y - Cy
+
+2.  Compute the slope of QS (shown in diagram), 
+slope = (Qy-Sy)/(Qx-Sx)
+3.  Compute the arc tangent of the slope of QS
+theta = arctan(slope)
+4.  Rotate coordinates withe rotation matrix using theta and also record -theta for inverse coordinate transformation.
+Alternately the formula of rotation of coordinates is given by (from steps above):
+xrotate = xtranslate*cos(theta) - ytranslate*sin(theta)
+yrotate = xtranslate*sin(theta) + ytranslate*cos(theta)
+
+You only need to compute the rotation of coordinates on the coordinate P (in diagram).
+
+5. Compute Vy' using formula +/- (R^2-x^2)^1/2 where R is the radius of the circle.
+Compute two solutions  setVy' = +/- (R^2-xrotate^2)^1/2}.
+Then compute distance of setVy' relative P and choose min{distance(setVy')}
+6.
+Vx' = xrotate
+Vy' = min{distance(setVy')} from step 5.
+
+7.  Now convert V back to the original coordinate axis.
+Vx = Vx'*cos(-theta)-Vy'*sin(-theta)
+Vy = Vx'*sin(-theta)+Vy'*cos(-theta)
+
+8.  Inverse translate coordinates back to the original non translated coordinate system.
+Vx = Vx + Cx
+Vy = Vy + Cy
