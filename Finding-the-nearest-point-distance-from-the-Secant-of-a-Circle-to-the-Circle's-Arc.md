@@ -13,7 +13,7 @@ xtranslate = x - Cx
 ytranslate = y - Cy
 
 2.  Compute the slope of QS (shown in diagram), 
-slope = (Qy-Sy)/(Qx-Sx)
+slope = (Qy-Sy)/(Qx-Sx)  
 3.  Compute the arc tangent of the slope of QS
 theta = arctan(slope)
 4.  Rotate coordinates withe rotation matrix using theta and also record -theta for inverse coordinate transformation.
@@ -25,10 +25,10 @@ You only need to compute the rotation of coordinates on the coordinate P (in dia
 
 5. Compute Vy' using formula +/- (R^2-x^2)^1/2 where R is the radius of the circle.
 Compute two solutions  setVy' = +/- (R^2-xrotate^2)^1/2}.
-Then compute distance of setVy' relative P and choose min{distance(setVy')}
+Then compute distance of setVy' relative P and choose Vy' = min{distance(setVy')}
 6.
 Vx' = xrotate
-Vy' = min{distance(setVy')} from step 5.
+Vy' from step 5.
 
 7.  Now convert V back to the original coordinate axis.
 Vx = Vx' x cos(-theta)-Vy' x sin(-theta)
