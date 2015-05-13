@@ -43,7 +43,7 @@ Then compute distance of setVy' relative P and choose Vy' = min{distance(setVy')
 6.
 Vx' = xrotate  
 
-Vy' from step 5.  
+Vy' from step 5    
 
 
 7.  Now convert V back to the original coordinate axis.  
