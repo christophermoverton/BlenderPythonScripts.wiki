@@ -18,8 +18,8 @@ slope = (Qy-Sy)/(Qx-Sx)
 theta = arctan(slope)
 4.  Rotate coordinates withe rotation matrix using theta and also record -theta for inverse coordinate transformation.
 Alternately the formula of rotation of coordinates is given by (from steps above):
-xrotate = xtranslate*cos(theta) - ytranslate*sin(theta)
-yrotate = xtranslate*sin(theta) + ytranslate*cos(theta)
+xrotate = xtranslate x cos(theta) - ytranslate x sin(theta)
+yrotate = xtranslate x sin(theta) + ytranslate x cos(theta)
 
 You only need to compute the rotation of coordinates on the coordinate P (in diagram).
 
@@ -31,8 +31,8 @@ Vx' = xrotate
 Vy' = min{distance(setVy')} from step 5.
 
 7.  Now convert V back to the original coordinate axis.
-Vx = Vx'*cos(-theta)-Vy'*sin(-theta)
-Vy = Vx'*sin(-theta)+Vy'*cos(-theta)
+Vx = Vx' x cos(-theta)-Vy' x sin(-theta)
+Vy = Vx' x sin(-theta)+Vy' x cos(-theta)
 
 8.  Inverse translate coordinates back to the original non translated coordinate system.
 Vx = Vx + Cx
