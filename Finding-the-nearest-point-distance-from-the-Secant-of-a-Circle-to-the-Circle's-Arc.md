@@ -21,7 +21,7 @@ slope = (Qy-Sy)/(Qx-Sx)
   
 3.  Compute the arc tangent of the slope of QS  
 
-theta = arctan(slope)  
+theta = arctan(slope)+Pi/2 radians
 
 4.  Rotate coordinates withe rotation matrix using theta and also record -theta for inverse coordinate transformation.  
 
