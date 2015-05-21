@@ -21,3 +21,6 @@ update 5/20/15:
 
 ![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/SimpleComposite2.jpg)
 
+
+The figure below illustrates an example bonding
+![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/CompositeBonding.jpg)
