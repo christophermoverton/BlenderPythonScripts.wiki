@@ -24,3 +24,8 @@ update 5/20/15:
 
 The figure below illustrates an example bonding
 ![](https://github.com/christophermoverton/BlenderPythonScripts/wiki/CompositeBonding.jpg)
+
+
+update 5/26/15:  
+
+Finally a more obvious overlooked point in the provided algorithm here is the bonding process in so far as providing the necessary Complex for the CirclePack algorithm.  A Complex which, for instance, might be defined as random double bonds, however, leaving base Complexes isolated in so far as interior nodes isn't sufficient for the CirclePack computation methods.  Namely, a Complex in according to the algorithm need be supplied such that interior nodes have connection to at least a unique interior node other than itself.  This means we actually need modify the double bond process so that we actually form of one of two different triple bond types, or better yet as I have done in this algorithm forcing all random bonds to be triple in nature which may consist randomly of two different potential types.  The two different triple bond types are given by a central node which is always shared between two Complexes, and two additional nodes which may or may not be shared.  One might think of the chemistry analogy here in so far as 'weak' versus 'strong' bonding process where exterior nodes themselves might be like electrically charged ions which may be considered preserved distinct in the bonding process or entirely shared between  compound complexes.  Generally the geometric procedure in terms of accounting could be one in the same.
